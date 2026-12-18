@@ -1,0 +1,10 @@
+{
+  "id": "first-shift-bay-b-v1",
+  "waiting": { "minX": 1.89, "maxX": 3.23, "minZ": -3.04, "maxZ": -0.24 },
+  "vehicle": { "minX": -1.37, "maxX": 1.37, "minZ": -1.625, "maxZ": 4.625 },
+  "besideLoad": { "minX": 1.67, "maxX": 3.45, "minZ": -0.24, "maxZ": 1.27 },
+  "floor": { "minX": -6.99, "maxX": 20.97, "minZ": -7.35, "maxZ": 7.28 },
+  "approachEye": { "x": 2.56, "y": 1.58, "z": -2.68 },
+  "sideEye": { "x": 0.36, "y": 1.58, "z": -2.75 },
+  "lookAt": { "x": 2.56, "y": 0.65, "z": 0.63 }
+}

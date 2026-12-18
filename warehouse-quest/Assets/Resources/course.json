@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0",
+  "module_id": "warehouse_first_visit",
+  "module_version": "0.2.0",
+  "title": "Your first visit to this workplace",
+  "content_status": "illustrative_unvalidated",
+  "language": "en-GB",
+  "environment_id": "fictional_training_bay",
+  "environment_version": "0.2.0",
+  "target_duration_seconds": {
+    "minimum": 360,
+    "maximum": 480,
+    "is_time_limit": false
+  },
+  "learning_objectives": [
+    {
+      "objective_id": "O1",
+      "text": "Select the designated pedestrian route to the assigned bench."
+    },
+    {
+      "objective_id": "O2",
+      "text": "Choose a waiting position on the marked walkway before a blocked pallet."
+    },
+    {
+      "objective_id": "O3",
+      "text": "Locate the specified reporting point for that obstruction."
+    }
+  ],
+  "briefing_rules": [
+    "This is an illustrative workplace exercise.",
+    "Use the pedestrian gate marked for your assigned bench. The centre aisle is for vehicles.",
+    "If a pallet blocks your route, wait on the pedestrian side before you reach the load.",
+    "File a blocked-route ticket at the Supervisor help point."
+  ],
+  "environment_contract": {
+    "navigation_anchor_ids": [
+      "entry",
+      "junction",
+      "inspect_a",
+      "inspect_b",
+      "report_view"
+    ],
+    "selectable_target_ids": [
+      "route_a",
+      "route_b",
+      "vehicle_shortcut",
+      "supervisor_help_point",
+      "emergency_point",
+      "general_information_board"
+    ],
+    "destination_ids": [
+      "bench_a",
+      "bench_b"
+    ],
+    "prop_ids": [
+      "route_obstruction"
+    ],
+    "prop_pose_ids": [
+      "obstruction_storage",
+      "obstruction_a",
+      "obstruction_b"
+    ],
+    "unit_scale_metres": 1.0,
+    "design_dimensions_metres": {
+      "width": 8.0,
+      "depth": 6.0
+    },
+    "binding_note": "Scene transforms and assets must be supplied during implementation. These identifiers are a contract, not asset paths."
+  },
+  "variants": [
+    {
+      "variant_id": "practice_a",
+      "phase": "practice",
+      "destination_id": "bench_a",
+      "feedback_policy": "immediate",
+      "allow_training_hints": true,
+      "allow_skip": false,
+      "max_committed_answers_per_task": null,
+      "completion_policy": "correct_or_demonstrated",
+      "tasks": [
+        {
+          "task_id": "D1",
+          "objective_id": "O1",
+          "prompt": "You are assigned to Bench A. Which gate leads to your work area?",
+          "interaction_mode": "route_gate",
+          "spawn_anchor_id": "entry",
+          "allowed_viewpoint_ids": [
+            "entry",
+            "junction"
+          ],
+          "prop_setup": [
+            {
+              "prop_id": "route_obstruction",
+              "pose_id": "obstruction_storage",
+              "active": false
+            }
+          ],
+          "transition_before_task": false,
+          "choices": [
+            {
+              "choice_id": "route_a",
+              "label": "Pedestrian route to Bench A",
+              "target_id": "route_a",
+              "feedback": "This is the marked pedestrian route to your assigned bench."
+            },
+            {
+              "choice_id": "route_b",
+              "label": "Pedestrian route to Bench B",
+              "target_id": "route_b",
+              "feedback": "This pedestrian route leads to Bench B. Your assigned destination was Bench A."
+            },
+            {
+              "choice_id": "vehicle_shortcut",
+              "label": "Route through the vehicle area",
+              "target_id": "vehicle_shortcut",
+              "feedback": "The briefing identifies this area as a vehicle area. Use the marked pedestrian route to your assigned bench in this exercise."
+            }
+          ],
+          "correct_choice_id": "route_a",
+          "hint": {
+            "text": "Find the marked pedestrian route that leads to Bench A. The vehicle area is a different route.",
+            "highlight_target_ids": [
+              "route_a"
+            ]
+          }
+        },
+        {
+          "task_id": "D2",
+          "objective_id": "O2",
+          "prompt": "A delivery pallet blocks the walkway to Bench A. Mark where you would wait.",
+          "interaction_mode": "place_marker",
+          "spawn_anchor_id": "inspect_a",
+          "allowed_viewpoint_ids": [
+            "junction",
+            "inspect_a"
+          ],
+          "prop_setup": [
+            {
+              "prop_id": "route_obstruction",
+              "pose_id": "obstruction_a",
+              "active": true
+            }
+          ],
+          "transition_before_task": true,
+          "choices": [
+            {
+              "choice_id": "stop_and_report",
+              "label": "On the walkway before the pallet",
+              "target_id": null,
+              "feedback": "You stayed on the pedestrian route, clear of the load. Report the obstruction from here."
+            },
+            {
+              "choice_id": "beside_load",
+              "label": "Beside the load at the pallet edge",
+              "target_id": null,
+              "feedback": "At the pallet edge you are beside the load. The visitor briefing asks you to wait on the walkway before reaching it."
+            },
+            {
+              "choice_id": "use_vehicle_shortcut",
+              "label": "In the vehicle aisle",
+              "target_id": null,
+              "feedback": "Vehicles use this aisle. The waiting position for this visit is on the marked pedestrian route before the pallet."
+            }
+          ],
+          "correct_choice_id": "stop_and_report",
+          "hint": {
+            "text": "Look for the footprint on the marked walkway before you reach the delivery.",
+            "highlight_target_ids": []
+          }
+        },
+        {
+          "task_id": "D3",
+          "objective_id": "O3",
+          "prompt": "You have a blocked-route ticket for Bench A. Which station should receive it?",
+          "interaction_mode": "file_ticket",
+          "spawn_anchor_id": "report_view",
+          "allowed_viewpoint_ids": [
+            "report_view",
+            "junction"
+          ],
+          "prop_setup": [
+            {
+              "prop_id": "route_obstruction",
+              "pose_id": "obstruction_a",
+              "active": true
+            }
+          ],
+          "transition_before_task": true,
+          "choices": [
+            {
+              "choice_id": "supervisor_help_point",
+              "label": "Supervisor help point",
+              "target_id": "supervisor_help_point",
+              "feedback": "The Supervisor help point receives ordinary blocked-route tickets in this bay."
+            },
+            {
+              "choice_id": "emergency_point",
+              "label": "Emergency point",
+              "target_id": "emergency_point",
+              "feedback": "This scenario concerns the ordinary obstruction described in the briefing. Its designated reporting point is the Supervisor help point."
+            },
+            {
+              "choice_id": "general_information_board",
+              "label": "General information board",
+              "target_id": "general_information_board",
+              "feedback": "This board provides background information. The briefing directs this report to the Supervisor help point."
+            }
+          ],
+          "correct_choice_id": "supervisor_help_point",
+          "hint": {
+            "text": "The briefing assigns ordinary route-obstruction reports to the Supervisor help point.",
+            "highlight_target_ids": [
+              "supervisor_help_point"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "variant_id": "assessment_b",
+      "phase": "assessment",
+      "destination_id": "bench_b",
+      "feedback_policy": "deferred",
+      "allow_training_hints": true,
+      "allow_skip": true,
+      "max_committed_answers_per_task": 1,
+      "completion_policy": "answered_or_skipped",
+      "tasks": [
+        {
+          "task_id": "D1",
+          "objective_id": "O1",
+          "prompt": "You are assigned to Bench B. Which gate leads to your work area?",
+          "interaction_mode": "route_gate",
+          "spawn_anchor_id": "entry",
+          "allowed_viewpoint_ids": [
+            "entry",
+            "junction"
+          ],
+          "prop_setup": [
+            {
+              "prop_id": "route_obstruction",
+              "pose_id": "obstruction_storage",
+              "active": false
+            }
+          ],
+          "transition_before_task": false,
+          "choices": [
+            {
+              "choice_id": "route_a",
+              "label": "Pedestrian route to Bench A",
+              "target_id": "route_a",
+              "feedback": "This pedestrian route leads to Bench A. Your assigned destination was Bench B."
+            },
+            {
+              "choice_id": "route_b",
+              "label": "Pedestrian route to Bench B",
+              "target_id": "route_b",
+              "feedback": "This is the marked pedestrian route to your assigned bench."
+            },
+            {
+              "choice_id": "vehicle_shortcut",
+              "label": "Route through the vehicle area",
+              "target_id": "vehicle_shortcut",
+              "feedback": "The briefing identifies this area as a vehicle area. Use the marked pedestrian route to your assigned bench in this exercise."
+            }
+          ],
+          "correct_choice_id": "route_b",
+          "hint": {
+            "text": "Find the marked pedestrian route that leads to Bench B. The vehicle area is a different route.",
+            "highlight_target_ids": [
+              "route_b"
+            ]
+          }
+        },
+        {
+          "task_id": "D2",
+          "objective_id": "O2",
+          "prompt": "A delivery pallet blocks the walkway to Bench B. Mark where you would wait.",
+          "interaction_mode": "place_marker",
+          "spawn_anchor_id": "inspect_b",
+          "allowed_viewpoint_ids": [
+            "junction",
+            "inspect_b"
+          ],
+          "prop_setup": [
+            {
+              "prop_id": "route_obstruction",
+              "pose_id": "obstruction_b",
+              "active": true
+            }
+          ],
+          "transition_before_task": true,
+          "choices": [
+            {
+              "choice_id": "stop_and_report",
+              "label": "On the walkway before the pallet",
+              "target_id": null,
+              "feedback": "You stayed on the pedestrian route, clear of the load. Report the obstruction from here."
+            },
+            {
+              "choice_id": "beside_load",
+              "label": "Beside the load at the pallet edge",
+              "target_id": null,
+              "feedback": "At the pallet edge you are beside the load. The visitor briefing asks you to wait on the walkway before reaching it."
+            },
+            {
+              "choice_id": "use_vehicle_shortcut",
+              "label": "In the vehicle aisle",
+              "target_id": null,
+              "feedback": "Vehicles use this aisle. The waiting position for this visit is on the marked pedestrian route before the pallet."
+            }
+          ],
+          "correct_choice_id": "stop_and_report",
+          "hint": {
+            "text": "Look for the footprint on the marked walkway before you reach the delivery.",
+            "highlight_target_ids": []
+          }
+        },
+        {
+          "task_id": "D3",
+          "objective_id": "O3",
+          "prompt": "You have a blocked-route ticket for Bench B. Which station should receive it?",
+          "interaction_mode": "file_ticket",
+          "spawn_anchor_id": "report_view",
+          "allowed_viewpoint_ids": [
+            "report_view",
+            "junction"
+          ],
+          "prop_setup": [
+            {
+              "prop_id": "route_obstruction",
+              "pose_id": "obstruction_b",
+              "active": true
+            }
+          ],
+          "transition_before_task": true,
+          "choices": [
+            {
+              "choice_id": "supervisor_help_point",
+              "label": "Supervisor help point",
+              "target_id": "supervisor_help_point",
+              "feedback": "The Supervisor help point receives ordinary blocked-route tickets in this bay."
+            },
+            {
+              "choice_id": "emergency_point",
+              "label": "Emergency point",
+              "target_id": "emergency_point",
+              "feedback": "This scenario concerns the ordinary obstruction described in the briefing. Its designated reporting point is the Supervisor help point."
+            },
+            {
+              "choice_id": "general_information_board",
+              "label": "General information board",
+              "target_id": "general_information_board",
+              "feedback": "This board provides background information. The briefing directs this report to the Supervisor help point."
+            }
+          ],
+          "correct_choice_id": "supervisor_help_point",
+          "hint": {
+            "text": "The briefing assigns ordinary route-obstruction reports to the Supervisor help point.",
+            "highlight_target_ids": [
+              "supervisor_help_point"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "assessment_policy": {
+    "assessment_task_ids": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "practice_contributes_to_assessment": false,
+    "explicit_confirmation_required": true,
+    "first_committed_answer_immutable": true,
+    "training_hint_marks_assisted": true,
+    "facilitator_answer_help_marks_assisted": true,
+    "control_help_marks_assisted": false,
+    "time_affects_result": false,
+    "task_outcomes": [
+      "correct_independent",
+      "correct_assisted",
+      "incorrect",
+      "skipped",
+      "not_answered"
+    ],
+    "overall_outcomes": [
+      "independent",
+      "supported",
+      "review_needed",
+      "incomplete"
+    ],
+    "retake_policy": "new_session_linked_to_previous",
+    "result_meaning": "Performance in this fictional exercise; not workplace authorisation or certification.",
+    "outcome_source": "durable_assessment_decision_or_skip_events",
+    "terminal_session_statuses_immutable": true,
+    "completion_marker": "session_completed"
+  },
+  "implementation_notes": [
+    "Configuration example for the proposed application. It is not a runnable Unity project.",
+    "Keep landmarks fixed between variants. Change the assigned bench and authored obstruction pose only.",
+    "Answer targets and movement waypoints are different concepts. Incorrect answer targets stay selectable.",
+    "Resolve all content IDs before allowing an assessment to start.",
+    "Use ordinary mesh geometry for the movable obstruction.",
+    "For a customer pilot, replace fictional rules and review the complete content with that customer."
+  ]
+}

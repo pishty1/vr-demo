@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Captured room setup</title>
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;display:grid;grid-template-columns:minmax(260px,340px) 1fr;height:100dvh;background:#1c2927;color:#fff6e1;font:16px/1.45 system-ui,sans-serif}aside{padding:24px;overflow:auto}h1{font-size:24px;margin:0 0 16px}label{display:block;margin:16px 0}input,select{width:100%;margin-top:5px}button,input,select{font:inherit}button{padding:7px 12px;border-radius:5px;border:0;margin:4px 4px 4px 0}button:enabled{cursor:pointer;background:#ffdc89}main{min-width:0;min-height:0}canvas{display:block;width:100%;height:100%}small{color:#b8d4c6}a{color:#c0ebd9}@media(max-width:600px){body{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{max-height:48vh;padding:12px}}
+</style>
+<aside><a href="./">Warehouse induction</a> · <a href="./room.html">Captured room</a><h1>Captured room setup</h1>
+<label>Exercise<select id="workflow"><option value="room">Visitor waiting points</option><option value="warehouse">Warehouse induction</option></select></label>
+<label id="site-name-label" hidden>Site name<input id="site-name" placeholder="Warehouse site draft"></label>
+<label>iPhone Gaussian splat<input type="file" id="file" accept=".spz,.ply"></label>
+<label>Distance between first two floor marks (metres)<input id="distance" type="number" min=".01" step="any" placeholder="Measured distance"></label>
+<p id="status" aria-live="polite">Open your scan to align the room and mark the two waiting spots.</p>
+<small>Drag to orbit, right-drag to pan, scroll to zoom. Double-click a surface to mark it.</small>
+<p><button id="undo" disabled>Undo point</button><button id="preview" disabled>Try exercise</button><button id="save" disabled>Save room.json</button></p>
+<small id="site-guidance" hidden>Keep the scan, the exported site.json and your reviewed module.json together for the site build.</small>
+</aside><main></main><script type="module" src="/room-setup.js"></script></html>

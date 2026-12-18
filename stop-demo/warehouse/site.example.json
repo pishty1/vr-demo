@@ -1,0 +1,172 @@
+{
+  "name": "Your warehouse",
+  "approval": "",
+  "module": "../../warehouse-first-visit.module.json",
+  "destinations": {
+    "practice": "Bench A",
+    "assessment": "Bench B"
+  },
+  "scan": {
+    "file": "warehouse.ply",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotationDegrees": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  "views": {
+    "entry": {
+      "label": "Visitor entrance",
+      "eye": [
+        0,
+        1.58,
+        4.38
+      ],
+      "lookAt": [
+        0,
+        1.26,
+        -2.8
+      ]
+    },
+    "junction": {
+      "label": "Route junction",
+      "eye": [
+        0,
+        1.58,
+        2.9
+      ],
+      "lookAt": [
+        0,
+        1.11,
+        -3.9
+      ]
+    },
+    "inspect_a": {
+      "label": "Bench A walkway",
+      "eye": [
+        -1.72,
+        1.58,
+        2.15
+      ],
+      "lookAt": [
+        -2.55,
+        0.98,
+        -1.9
+      ]
+    },
+    "inspect_b": {
+      "label": "Bench B walkway",
+      "eye": [
+        1.72,
+        1.58,
+        2.15
+      ],
+      "lookAt": [
+        2.55,
+        0.98,
+        -1.9
+      ]
+    },
+    "report_view": {
+      "label": "Reporting points",
+      "eye": [
+        0,
+        1.58,
+        -3.25
+      ],
+      "lookAt": [
+        0,
+        1.56,
+        -7.45
+      ]
+    }
+  },
+  "landmarks": {
+    "route_a": {
+      "code": "A",
+      "label": "BENCH A",
+      "legend": "PEDESTRIAN ROUTE",
+      "pose": [
+        -2.56,
+        2.05,
+        -3.12,
+        0
+      ]
+    },
+    "vehicle_shortcut": {
+      "code": "V",
+      "label": "VEHICLE AREA",
+      "legend": "VEHICLE ACCESS",
+      "pose": [
+        0,
+        1.96,
+        -3.75,
+        0
+      ]
+    },
+    "route_b": {
+      "code": "B",
+      "label": "BENCH B",
+      "legend": "PEDESTRIAN ROUTE",
+      "pose": [
+        2.56,
+        2.05,
+        -3.12,
+        0
+      ]
+    },
+    "emergency_point": {
+      "code": "+",
+      "label": "EMERGENCY",
+      "legend": "EMERGENCY POINT",
+      "pose": [
+        -2.22,
+        1.65,
+        -7.28,
+        0
+      ]
+    },
+    "supervisor_help_point": {
+      "code": "S",
+      "label": "SUPERVISOR",
+      "legend": "HELP POINT",
+      "pose": [
+        0,
+        1.65,
+        -7.28,
+        0
+      ]
+    },
+    "general_information_board": {
+      "code": "i",
+      "label": "INFORMATION",
+      "legend": "GENERAL NOTICEBOARD",
+      "pose": [
+        2.22,
+        1.65,
+        -7.28,
+        0
+      ]
+    }
+  },
+  "obstructions": {
+    "obstruction_a": [
+      -2.56,
+      0,
+      -0.63,
+      0
+    ],
+    "obstruction_b": [
+      2.56,
+      0,
+      -0.63,
+      0
+    ]
+  }
+}

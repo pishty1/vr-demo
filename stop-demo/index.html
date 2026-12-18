@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172e29"><title>First Shift · Warehouse induction</title>
+  <link rel="stylesheet" href="./warehouse/style.css">
+</head>
+<body>
+  <header class="mast">
+    <a href="./" id="home" class="brand" aria-label="First Shift home"><i class="mark" aria-hidden="true"></i>First Shift</a>
+    <nav aria-label="Main navigation"><button id="nav-training" aria-current="page">Induction</button><button id="nav-records">Session records</button><a href="./room.html" id="capture-link">Captured room <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main class="workspace">
+    <section class="sheet" aria-label="Induction controls">
+      <div class="sheet-main" id="content" aria-live="polite" aria-atomic="false"></div>
+      <div id="actions" class="actions" aria-label="Session actions"></div>
+    </section>
+    <section id="stage" class="stage" aria-label="Training environment">
+      <canvas id="view" aria-label="Warehouse 3D view"></canvas><div id="plan" class="floor-plan"></div>
+      <div class="stage-tools"><span class="live-tag"><i></i><span id="view-label">Training bay</span></span><button type="button" id="toggle-plan" aria-pressed="false">Show floor plan</button></div>
+      <div class="scene-caption"><div><span class="overline">Current viewpoint</span><strong id="place">Visitor entrance</strong></div><button id="vr" hidden>Enter VR</button></div>
+    </section>
+  </main>
+  <footer class="foot"><span>Training demo · Fictional workplace</span><a href="./pilot.html">Customer pilot brief <span aria-hidden="true">↗</span></a><span id="offline"></span></footer>
+  <div id="notice" role="status"></div>
+  <script type="module" src="./warehouse/app.js"></script>
+</body></html>

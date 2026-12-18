@@ -1,0 +1,29 @@
+# Local exports, build products and device captures
+/output/
+/outputs/
+/target/
+/warehouse-quest/.utmp/
+/room-scanner/target/
+/stop-demo/public/scan/
+/stop-demo/public/room.json
+*.apk
+*.aab
+*.ipa
+*.ply
+
+# Signing and local configuration
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+
+# Workstation files
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,5 @@
+First Shift Warehouse
+
+The supervisor's original dialogue was recorded using Lily from ElevenLabs with the Multilingual v2 model. The finished recordings play offline.
+
+The extractor loop, reader acknowledgement, gate latch, cone contact and paper sounds were synthesised for First Shift Warehouse.

@@ -1,0 +1,348 @@
+{
+  "lines": [
+    {
+      "id": "coach-welcome",
+      "text": "Welcome to your first shift. Point at Start mission 1. Squeeze and release the trigger under your index finger."
+    },
+    {
+      "id": "coach-move",
+      "text": "Point at clear floor a short distance ahead. Push the right stick forward, then let go to teleport."
+    },
+    {
+      "id": "coach-walk",
+      "text": "Gently push the left stick forward to walk a short distance. Release it to stop."
+    },
+    {
+      "id": "coach-turn",
+      "text": "Push the right stick sideways once, then let go to turn."
+    },
+    {
+      "id": "coach-look",
+      "text": "Turn your head slightly to look left or right."
+    },
+    {
+      "id": "coach-ready",
+      "text": "Well done. Press A on the right controller or X on the left to begin. Use it again for your task."
+    },
+    {
+      "id": "coach-help",
+      "text": "Press A or X to see and hear your task. Press again to resume."
+    },
+    {
+      "id": "coach-left",
+      "text": "Look to your left for the gold arrow. Use the right stick to turn, or turn your head."
+    },
+    {
+      "id": "coach-right",
+      "text": "Look to your right for the gold arrow. Use the right stick to turn, or turn your head."
+    },
+    {
+      "id": "coach-near",
+      "text": "Move closer to the station. When the pointer turns gold, squeeze and release the trigger."
+    },
+    {
+      "id": "coach-aim",
+      "text": "Point at a station button. When the pointer turns gold, squeeze and release the trigger."
+    },
+    {
+      "id": "coach-done",
+      "text": "Well done. You inspected, picked, packed and dispatched your first order. Next, meet the deliveries at bay 03."
+    },
+    {
+      "id": "coach-intact",
+      "text": "The carton is intact. Select Accept to send it to stock."
+    },
+    {
+      "id": "coach-split",
+      "text": "The seam is split. Select Hold to set the carton aside."
+    },
+    {
+      "id": "unload",
+      "text": "Go to bay 03 beside Packing. Match the ID on the lorry doors, then go to Goods In."
+    },
+    {
+      "id": "pick",
+      "text": "Scan each bin, or grip a pack and release it over the cart."
+    },
+    {
+      "id": "pick-team",
+      "text": "Scan the blue bin once for each unit."
+    },
+    {
+      "id": "basket",
+      "text": "Choose up to five packs. Move them from the bins to the cart, then select Weigh."
+    },
+    {
+      "id": "weigh",
+      "text": "Go to Pack and Weigh. Select Weigh to check the order."
+    },
+    {
+      "id": "pack",
+      "text": "Check the scale. Choose Small for up to 1000 g, or Large for anything heavier."
+    },
+    {
+      "id": "print",
+      "text": "Grip the label and release it on the carton, or select Print label."
+    },
+    {
+      "id": "print-team",
+      "text": "Select Print label on the printer."
+    },
+    {
+      "id": "load",
+      "text": "Select Send, or grip the parcel and release it on Send."
+    },
+    {
+      "id": "load-team",
+      "text": "Select Send on the conveyor."
+    },
+    {
+      "id": "transit",
+      "text": "Follow the conveyor to the far end. Wait for the parcel to arrive."
+    },
+    {
+      "id": "collect",
+      "text": "Select Collect at the end of the conveyor. Check the door on the label."
+    },
+    {
+      "id": "palletize",
+      "text": "Read the parcel label. Grip the parcel and release it on the matching pallet, or select that pallet."
+    },
+    {
+      "id": "palletize-team",
+      "text": "Select the pallet shown on the parcel label."
+    },
+    {
+      "id": "release",
+      "text": "Check the loaded parcel and select Dispatch load."
+    },
+    {
+      "id": "wait",
+      "text": "Wait for your station to take over."
+    },
+    {
+      "id": "report",
+      "text": "Select the walkway you are reporting."
+    },
+    {
+      "id": "receive-A-12",
+      "text": "Inspect A-12 at Goods In. Select Hold for a split seam, or Accept for an intact carton."
+    },
+    {
+      "id": "put-A-12",
+      "text": "Store A-12 at Stock Control. Scan the matching bin or grip the carton and release it on the bin."
+    },
+    {
+      "id": "put-team-A-12",
+      "text": "Store A-12 at Stock Control. Scan the matching bin."
+    },
+    {
+      "id": "count-A-12",
+      "text": "Count the packs in bin A-12 at Stock Control. Select the quantity you see."
+    },
+    {
+      "id": "pick-A-12-1",
+      "text": "Pick 1 from A-12."
+    },
+    {
+      "id": "pick-A-12-2",
+      "text": "Pick 2 from A-12."
+    },
+    {
+      "id": "pick-A-12-3",
+      "text": "Pick 3 from A-12."
+    },
+    {
+      "id": "pick-A-12-4",
+      "text": "Pick 4 from A-12."
+    },
+    {
+      "id": "pick-A-12-5",
+      "text": "Pick 5 from A-12."
+    },
+    {
+      "id": "receive-A-21",
+      "text": "Inspect A-21 at Goods In. Select Hold for a split seam, or Accept for an intact carton."
+    },
+    {
+      "id": "put-A-21",
+      "text": "Store A-21 at Stock Control. Scan the matching bin or grip the carton and release it on the bin."
+    },
+    {
+      "id": "put-team-A-21",
+      "text": "Store A-21 at Stock Control. Scan the matching bin."
+    },
+    {
+      "id": "count-A-21",
+      "text": "Count the packs in bin A-21 at Stock Control. Select the quantity you see."
+    },
+    {
+      "id": "pick-A-21-1",
+      "text": "Pick 1 from A-21."
+    },
+    {
+      "id": "pick-A-21-2",
+      "text": "Pick 2 from A-21."
+    },
+    {
+      "id": "pick-A-21-3",
+      "text": "Pick 3 from A-21."
+    },
+    {
+      "id": "pick-A-21-4",
+      "text": "Pick 4 from A-21."
+    },
+    {
+      "id": "pick-A-21-5",
+      "text": "Pick 5 from A-21."
+    },
+    {
+      "id": "receive-C-04",
+      "text": "Inspect C-04 at Goods In. Select Hold for a split seam, or Accept for an intact carton."
+    },
+    {
+      "id": "put-C-04",
+      "text": "Store C-04 at Stock Control. Scan the matching bin or grip the carton and release it on the bin."
+    },
+    {
+      "id": "put-team-C-04",
+      "text": "Store C-04 at Stock Control. Scan the matching bin."
+    },
+    {
+      "id": "count-C-04",
+      "text": "Count the packs in bin C-04 at Stock Control. Select the quantity you see."
+    },
+    {
+      "id": "pick-C-04-1",
+      "text": "Pick 1 from C-04."
+    },
+    {
+      "id": "pick-C-04-2",
+      "text": "Pick 2 from C-04."
+    },
+    {
+      "id": "pick-C-04-3",
+      "text": "Pick 3 from C-04."
+    },
+    {
+      "id": "pick-C-04-4",
+      "text": "Pick 4 from C-04."
+    },
+    {
+      "id": "pick-C-04-5",
+      "text": "Pick 5 from C-04."
+    },
+    {
+      "id": "receive-C-40",
+      "text": "Inspect C-40 at Goods In. Select Hold for a split seam, or Accept for an intact carton."
+    },
+    {
+      "id": "put-C-40",
+      "text": "Store C-40 at Stock Control. Scan the matching bin or grip the carton and release it on the bin."
+    },
+    {
+      "id": "put-team-C-40",
+      "text": "Store C-40 at Stock Control. Scan the matching bin."
+    },
+    {
+      "id": "count-C-40",
+      "text": "Count the packs in bin C-40 at Stock Control. Select the quantity you see."
+    },
+    {
+      "id": "pick-C-40-1",
+      "text": "Pick 1 from C-40."
+    },
+    {
+      "id": "pick-C-40-2",
+      "text": "Pick 2 from C-40."
+    },
+    {
+      "id": "pick-C-40-3",
+      "text": "Pick 3 from C-40."
+    },
+    {
+      "id": "pick-C-40-4",
+      "text": "Pick 4 from C-40."
+    },
+    {
+      "id": "pick-C-40-5",
+      "text": "Pick 5 from C-40."
+    },
+    {
+      "id": "receive-D-08",
+      "text": "Inspect D-08 at Goods In. Select Hold for a split seam, or Accept for an intact carton."
+    },
+    {
+      "id": "put-D-08",
+      "text": "Store D-08 at Stock Control. Scan the matching bin or grip the carton and release it on the bin."
+    },
+    {
+      "id": "put-team-D-08",
+      "text": "Store D-08 at Stock Control. Scan the matching bin."
+    },
+    {
+      "id": "count-D-08",
+      "text": "Count the packs in bin D-08 at Stock Control. Select the quantity you see."
+    },
+    {
+      "id": "pick-D-08-1",
+      "text": "Pick 1 from D-08."
+    },
+    {
+      "id": "pick-D-08-2",
+      "text": "Pick 2 from D-08."
+    },
+    {
+      "id": "pick-D-08-3",
+      "text": "Pick 3 from D-08."
+    },
+    {
+      "id": "pick-D-08-4",
+      "text": "Pick 4 from D-08."
+    },
+    {
+      "id": "pick-D-08-5",
+      "text": "Pick 5 from D-08."
+    },
+    {
+      "id": "door-01",
+      "text": "Take the parcel to Dispatch and select Hand over at Door 01."
+    },
+    {
+      "id": "detour-01",
+      "text": "Return along the belt to Packing. Pass Goods In and turn down the walkway to Door 01."
+    },
+    {
+      "id": "door-02",
+      "text": "Take the parcel to Dispatch and select Hand over at Door 02."
+    },
+    {
+      "id": "detour-02",
+      "text": "Return along the belt to Packing. Pass Goods In and turn down the walkway to Door 02."
+    },
+    {
+      "id": "incident-route",
+      "text": "The aisle behind Staging is blocked. Dispatch is waiting for this order. Choose a radio response."
+    },
+    {
+      "id": "incident-scanner",
+      "text": "Scanner offline. The last item has no scan confirmation. Choose a radio response."
+    },
+    {
+      "id": "incident-missing",
+      "text": "The next bin is empty. The stock system still lists the item. Choose a radio response."
+    },
+    {
+      "id": "incident-priority",
+      "text": "Dispatch needs the next order first. Nothing has been picked yet. Choose a radio response."
+    },
+    {
+      "id": "incident-belt",
+      "text": "The conveyor stopped with a parcel on it. Choose a radio response."
+    },
+    {
+      "id": "incident-dock",
+      "text": "Dispatch has changed the door. The old label is invalid. Choose a radio response."
+    }
+  ]
+}
